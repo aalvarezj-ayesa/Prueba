@@ -1,0 +1,29 @@
+{
+  "generator-jhipster": {
+    "applicationType": "monolith",
+    "authManagement": true,
+    "authType": "jwt",
+    "authenticationType": "jwt",
+    "baseName": "Pruebagit",
+    "clientFramework": "react",
+    "creationTimestamp": 1761038102240,
+    "dataBaseName": "Pruebagit",
+    "databaseType": "sql",
+    "devDatabaseType": "postgresql",
+    "devServerPort": 9060,
+    "enableTranslation": true,
+    "entities": [],
+    "frontFramework": "react",
+    "internalization": true,
+    "javaPackageName": "as.as.as",
+    "jhipsterVersion": "8.1.0",
+    "jwtSecretKey": "OWFkODNlYjk3OWIzM2IxMmVmODViOGJkNDFlY2ZmNGEyZGVlNjM4ZjAzN2M3NWQxZDRkZGJlZTU1OTU3NmVlNTk4ZWY4ODIwYTQ2OGUwZGRhZjFkZDc1YmI0ZGIwYmEzYTU4ZDJmODdkYjhlZjgwMDFlNGYyNGU0YmY4MGQ3ZjY=",
+    "languages": [
+      "bg"
+    ],
+    "nativeLanguage": "bg",
+    "packageName": "as.as.as",
+    "prodDatabaseType": "postgresql",
+    "skipUserManagement": false
+  }
+}
